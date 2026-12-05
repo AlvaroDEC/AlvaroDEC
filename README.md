@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer coding" />
+<img align="right" width="340" src="./assets/dev-setup.svg" alt="Developer working at a night-time desk setup with two monitors" />
 
 I'm a **Systems Engineer** passionate about building reliable software and connecting systems through technology.
 
