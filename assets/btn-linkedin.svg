@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="173" height="52" viewBox="0 0 173 52" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
-  <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13203A"/><stop offset="1" stop-color="#0B1426"/></linearGradient></defs>
-  <rect x="1" y="1" width="171" height="50" rx="13" fill="url(#b)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.3"/>
-  <g transform="translate(24 13)"><rect x="0" y="0" width="26" height="26" rx="5" fill="#0A66C2"/><text x="13" y="19.5" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">in</text></g>
-  <text x="64" y="32" font-size="17" font-weight="600" fill="#F1F5F9">LinkedIn</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="376" height="90" viewBox="0 0 376 90" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<g transform="translate(16 0)">
+  <rect x="1" y="1" width="358" height="80" rx="14" fill="#0B1220" stroke="#1E3A5F"/>
+  <rect x="18" y="17" width="48" height="48" rx="12" fill="#0E2233" stroke="#164E63"/>
+  <g transform="translate(30 29)"><rect x="0" y="0" width="24" height="24" rx="4" fill="none" stroke="#22D3EE" stroke-width="2"/><rect x="5" y="10" width="3" height="9" fill="#22D3EE"/><circle cx="6.5" cy="6.5" r="1.8" fill="#22D3EE"/><path d="M11 19 V10 h3 v1.5 c.8-1.2 1.9-1.8 3.2-1.8 c2 0 2.8 1.3 2.8 3.6 V19 h-3 v-5.2 c0-1-.4-1.6-1.3-1.6 c-1 0-1.7.7-1.7 1.8 V19 z" fill="#22D3EE"/></g>
+  <text x="84" y="37" font-size="16" font-weight="600" fill="#F0F6FC">LinkedIn</text>
+  <text x="84" y="58" font-size="13.5" fill="#64748B">Connect with me</text>
+  <path d="M326 34 l7 7 l-7 7" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 </svg>
