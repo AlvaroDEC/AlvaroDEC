@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0.85" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#0891B2" stop-opacity="0.22"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0" cy="1" r="0.6">
+      <stop offset="0" stop-color="#0891B2" stop-opacity="0.10"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#1E3A5F"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#38BDF8" opacity="0.18"/>
+    </pattern>
+    <radialGradient id="dotFade" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dotMask"><rect x="560" y="0" width="340" height="280" fill="url(#dotFade)"/></mask>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="c1"><rect class="reveal r1" x="88" y="204" width="374" height="32"/></clipPath>
+    <clipPath id="c2"><rect class="reveal r2" x="88" y="204" width="440" height="32"/></clipPath>
+    <clipPath id="c3"><rect class="reveal r3" x="88" y="204" width="275" height="32"/></clipPath>
+  </defs>
+  <style>
+    .in { animation: in .8s ease-out both; }
+    @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .spin { animation: spin 24s linear infinite; transform-origin: 752px 118px; }
+    .spinR { animation: spin 36s linear infinite reverse; transform-origin: 752px 118px; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .pulse { animation: pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+
+    .phrase { opacity: 0; animation: cycle 12s infinite; }
+    .reveal { transform-box: fill-box; transform-origin: left center; animation: type 12s infinite; }
+    .p2, .r2 { animation-delay: 4s; } .p3, .r3 { animation-delay: 8s; }
+    @keyframes cycle { 0%, 31% { opacity: 1; } 33.33%, 100% { opacity: 0; } }
+    @keyframes type { 0% { transform: scaleX(0); } 14% { transform: scaleX(1); } 100% { transform: scaleX(1); } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect x="4" y="4" width="892" height="272" rx="24" fill="url(#bg)"/>
+  <rect x="4" y="4" width="892" height="272" rx="24" fill="url(#glowR)"/>
+  <rect x="4" y="4" width="892" height="272" rx="24" fill="url(#glowL)"/>
+  <rect x="560" y="4" width="336" height="272" fill="url(#dots)" mask="url(#dotMask)"/>
+
+  <!-- left: intro -->
+  <g class="in">
+    <text x="56" y="70" font-family="'Fira Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#22D3EE">// hello world, I'm</text>
+    <text x="54" y="132" font-size="58" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Alvaro Espada</text>
+    <text x="56" y="172" font-size="20" fill="#CBD5E1">Software Engineer <tspan fill="#2A3B55">|</tspan> <tspan fill="url(#accent)" font-weight="600">Full Stack Developer</tspan></text>
+  </g>
+
+  <!-- typing line -->
+  <g font-family="'Fira Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="18">
+    <rect x="52" y="200" width="490" height="40" rx="10" fill="#0F1A30" stroke="#1E3A5F"/>
+    <text x="66" y="226" fill="#22D3EE" font-weight="700">❯</text>
+    <g class="phrase p1"><g clip-path="url(#c1)"><text x="88" y="226" fill="#E2E8F0" textLength="374" lengthAdjust="spacing">Building modern software solutions</text></g></g>
+    <g class="phrase p2"><g clip-path="url(#c2)"><text x="88" y="226" fill="#E2E8F0" textLength="440" lengthAdjust="spacing">Backend Development &amp; System Integration</text></g></g>
+    <g class="phrase p3"><g clip-path="url(#c3)"><text x="88" y="226" fill="#E2E8F0" textLength="275" lengthAdjust="spacing">Web &amp; Mobile Applications</text></g></g>
+  </g>
+
+  <!-- right: monogram -->
+  <g>
+    <circle cx="752" cy="118" r="78" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 10" class="spin"/>
+    <circle cx="752" cy="118" r="92" fill="none" stroke="#38BDF8" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="60 30" class="spinR"/>
+    <circle cx="752" cy="118" r="62" fill="#0F1A30" stroke="url(#accent)" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="752" y="134" text-anchor="middle" font-size="46" font-weight="800" fill="url(#accent)" letter-spacing="1">AE</text>
+    <circle cx="830" cy="118" r="4" fill="#22D3EE" class="pulse spin" filter="url(#glow)"/>
+  </g>
+
+  <!-- location chip -->
+  <g>
+    <rect x="667" y="210" width="170" height="32" rx="16" fill="#0F1A30" stroke="#1E3A5F"/>
+    <path d="M688 218 a6 6 0 0 1 6 6 c0 4.5 -6 10 -6 10 s-6 -5.5 -6 -10 a6 6 0 0 1 6 -6 z" fill="#22D3EE"/>
+    <circle cx="688" cy="224" r="2.2" fill="#0F1A30"/>
+    <text x="702" y="231" font-size="13.5" fill="#CBD5E1">Santa Cruz, Bolivia</text>
+  </g>
+
+  <rect x="4" y="4" width="892" height="272" rx="24" fill="none" stroke="url(#border)" stroke-width="2" opacity="0.55"/>
+</svg>
